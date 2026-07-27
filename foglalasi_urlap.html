@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foglalási űrlap</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Kiegészítő stílusok az űrlaphoz, a style.css design rendszerére építve */
+  .booking-form-section{
+    background:var(--bg);
+    padding:80px 0;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+  }
+  .form-card{
+    max-width:600px;
+    margin:0 auto;
+    background:var(--white);
+    border-radius:var(--radius);
+    border:1px solid rgba(40,44,46,0.08);
+    padding:44px 48px;
+    box-shadow:0 16px 40px rgba(40,44,46,0.06);
+  }
+  .form-card h1{
+    font-size:26px;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  .form-card p.form-lead{
+    color:var(--muted);
+    font-size:14.5px;
+    margin:0 0 32px;
+  }
+  .form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:20px;
+  }
+  .form-group{
+    display:flex;
+    flex-direction:column;
+  }
+  .form-group.full{
+    margin-bottom:20px;
+  }
+  .form-group label{
+    font-size:13px;
+    font-weight:600;
+    color:var(--graphite);
+    margin-bottom:7px;
+  }
+  .form-group input{
+    font-family:'Inter',sans-serif;
+    font-size:14.5px;
+    color:var(--ink);
+    background:var(--paper);
+    border:1.5px solid transparent;
+    border-radius:10px;
+    padding:11px 14px;
+    outline:none;
+    transition:border-color .2s ease, background .2s ease;
+  }
+  .form-group input::placeholder{
+    color:var(--muted);
+    opacity:0.8;
+  }
+  .form-group input:focus{
+    border-color:var(--teal);
+    background:var(--white);
+  }
+  .form-divider{
+    height:1px;
+    background:rgba(40,44,46,0.1);
+    margin:8px 0 24px;
+  }
+  .form-actions{
+    display:flex;
+    justify-content:flex-end;
+    gap:14px;
+    margin-top:12px;
+  }
+  @media (max-width:560px){
+    .form-card{padding:32px 24px;}
+    .form-row{grid-template-columns:1fr;gap:0;}
+    .form-actions{flex-direction:column-reverse;}
+    .form-actions .btn{width:100%;justify-content:center;}
+  }
+</style>
+</head>
+<body>
+
+<section class="booking-form-section">
+  <div class="wrap">
+    <div class="form-card">
+      <span class="eyebrow">Foglalás</span>
+      <h1>Foglalási adatok megadása</h1>
+      <p class="form-lead">Kérjük, töltse ki az alábbi mezőket a foglalás véglegesítéséhez.</p>
+
+      <form id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstname">Keresztnév</label>
+            <input type="text" id="firstname" name="firstname" placeholder="Anna" required>
+          </div>
+          <div class="form-group">
+            <label for="lastname">Vezetéknév</label>
+            <input type="text" id="lastname" name="lastname" placeholder="Kovács" required>
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label for="address">Állandó lakcím</label>
+          <input type="text" id="address" name="address" placeholder="1051 Budapest, Példa utca 1." required>
+        </div>
+
+        <div class="form-divider"></div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="checkin">Foglalás kezdete</label>
+            <input type="date" id="checkin" name="checkin" required>
+          </div>
+          <div class="form-group">
+            <label for="checkout">Foglalás vége</label>
+            <input type="date" id="checkout" name="checkout" required>
+          </div>
+        </div>
+
+        <div class="form-divider"></div>
+
+        <div class="form-group full">
+          <label for="phone">Telefonszám</label>
+          <input type="tel" id="phone" name="phone" placeholder="+36 30 123 4567" required>
+        </div>
+
+        <div class="form-group full" style="margin-bottom:0;">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="nev@pelda.hu" required>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost-dark" id="backBtn">Vissza</button>
+          <button type="submit" class="btn btn-teal">Küldés</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.getElementById('bookingForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('A foglalás elküldve!');
+  });
+  document.getElementById('backBtn').addEventListener('click', function(){
+    history.back();
+  });
+</script>
+
+</body>
+</html>

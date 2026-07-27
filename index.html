@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>City Center Stúdió Apartman | Szeged belvárosa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/iconfont/tabler-icons.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.ico">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">City Center <span>Stúdió</span></div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#bemutato">A stúdió</a>
+      <a href="#elhelyezkedes">Térkép</a>
+      <a href="#nevezetessegek">Nevezetességek</a>
+      <a href="#velemenyek">Vélemények</a>
+      <a href="#gyik">Gyik</a>
+      <a href="#foglalas">Kapcsolat</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <button class="btn btn-teal" style="padding:11px 22px;font-size:13.5px;" onclick="scrollToBooking()">Foglalás most</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menü megnyitása"><i class="ti ti-menu-2"></i></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">Szeged, belváros</span>
+      <h1>Szeged belvárosában, ahol minden élmény egy lépésre van</h1>
+      <p class="lead">Modern, otthonos stúdió apartman a város szívében – tökéletes választás pároknak, egyéni utazóknak és üzleti vendégeknek.</p>
+      <div class="hero-buttons">
+        <button class="btn btn-teal" onclick="scrollToBooking()">Foglalás most</button>
+        <a href="#bemutato" class="btn btn-ghost-dark">Nézd meg a képeket</a>
+      </div>
+      <div class="hero-features">
+        <div class="hero-feature"><i class="ti ti-map-pin"></i>Belvárosi elhelyezkedés</div>
+        <div class="hero-feature"><i class="ti ti-sparkles"></i>Modern felszereltség</div>
+        <div class="hero-feature"><i class="ti ti-tools-kitchen-2"></i>Saját konyha</div>
+        <div class="hero-feature"><i class="ti ti-coin"></i>Kiváló ár-érték arány</div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="images/110149165.jpg" alt="A stúdió apartman hálótere pasztellzöld fotellel">
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div class="intro-photo reveal">
+      <img src="images/110149230.jpg" alt="Ágy narancs és szürke díszpárnákkal">
+    </div>
+    <div class="reveal reveal-delay-2">
+      <span class="eyebrow">Bemutatkozás</span>
+      <h2>Otthonos kényelem Szeged szívében</h2>
+      <p>A frissen felújított stúdió letisztult, világos enteriőrrel, kényelmes franciaággyal és teljesen felszerelt kisebb konyhával várja vendégeit. Minden részletet úgy alakítottunk ki, hogy hosszabb-rövidebb tartózkodás alatt is otthon érezd magad.</p>
+      <p>A belváros forgalmas utcáitól néhány lépésre, mégis csendes környezetben helyezkedik el – így Szeged legfontosabb látnivalói gyalog, percek alatt elérhetők.</p>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="why-head reveal">
+      <span class="eyebrow">Előnyök</span>
+      <h2>Miért válaszd a City Center Stúdió Apartmant?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal reveal-delay-1">
+        <div class="num">01</div>
+        <h3>Pár perc sétára minden látnivalótól</h3>
+        <p>Dóm tér, Tisza-part, Széchenyi tér – mind gyalogos távolságban.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="num">02</div>
+        <h3>Modern, letisztult kialakítás</h3>
+        <p>Kényelmes ágy, stílusos enteriőr minden szegletben.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="num">03</div>
+        <h3>Saját konyha a teljes szabadságért</h3>
+        <p>Nem kell alkalmazkodni hotelidőkhöz – főzz, amikor csak kedved van hozzá.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-4">
+        <div class="num">04</div>
+        <h3>Csendes, privát tér</h3>
+        <p>Ideális pihenéshez és munkához is, zajmentes környezetben.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="details" id="bemutato">
+  <div class="wrap">
+    <div class="details-head reveal">
+      <div>
+        <span class="eyebrow">A stúdió</span>
+        <h2>A stúdió részletei</h2>
+      </div>
+      <p>Világos, letisztult tér, gondosan válogatott bútorokkal és minden szükséges felszereltséggel egy kényelmes tartózkodáshoz.</p>
+    </div>
+    <div class="gallery reveal reveal-delay-1">
+      <a href="images/110149182.jpg" target="_blank"><img src="images/110149182.jpg" alt="Hálótér és étkezőasztal"></a>
+      <a href="images/110149186.jpg" target="_blank"><img src="images/110149186.jpg" alt="Konyharész és fürdőszoba bejárat"></a>
+      <a href="images/110149233.jpg" target="_blank"><img src="images/110149233.jpg" alt="Franciaágy két oldali fotellel"></a>
+      <a href="images/110149165.jpg" target="_blank"><img src="images/110149165.jpg" alt="Hálótér pasztellzöld fotellel"></a>
+      <a href="images/110149230.jpg" target="_blank"><img src="images/110149230.jpg" alt="Ágy narancs és szürke díszpárnákkal"></a>
+    </div>
+    <div class="amenities reveal reveal-delay-2">
+      <div class="amenity"><i class="ti ti-wifi"></i><span>WiFi</span></div>
+      <div class="amenity"><i class="ti ti-air-conditioning"></i><span>Klíma</span></div>
+      <div class="amenity"><i class="ti ti-device-tv"></i><span>Smart TV</span></div>
+      <div class="amenity"><i class="ti ti-tools-kitchen-2"></i><span>Felszerelt konyha</span></div>
+      <div class="amenity"><i class="ti ti-shower"></i><span>Modern fürdőszoba</span></div>
+      <div class="amenity"><i class="ti ti-bed"></i><span>Kényelmes franciaágy</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="location" id="elhelyezkedes">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--teal-light)">Fekvés</span>
+    <h2 class="reveal">A város legjobb pontján</h2>
+    <p class="reveal reveal-delay-1">Az apartmanból minden fontos hely gyalogosan, néhány perc alatt elérhető – nincs szükség autóra vagy tömegközlekedésre a városnézéshez.</p>
+    <div class="location-grid">
+      <div class="map-box reveal reveal-delay-1">
+        <iframe
+          src="https://www.google.com/maps?q=46.2542929,20.145966&z=16&output=embed"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="City Center Stúdió Apartman térkép, Tisza Lajos krt. 51, Szeged">
+        </iframe>
+      </div>
+      <div class="distances reveal reveal-delay-2">
+        <div class="distance-item"><strong>Dóm tér</strong><span class="time">3 perc</span></div>
+        <div class="distance-item"><strong>Tisza-part</strong><span class="time">5 perc</span></div>
+        <div class="distance-item"><strong>Széchenyi tér</strong><span class="time">4 perc</span></div>
+        <div class="distance-item"><strong>Éttermek, kávézók</strong><span class="time">1–2 perc</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="landmarks" id="nevezetessegek">
+  <div class="wrap">
+    <div class="landmarks-head reveal">
+      <span class="eyebrow">A közelben</span>
+      <h2>Szegedi nevezetességek a szomszédban</h2>
+      <p>Kattints egy nevezetességre, és megnyitjuk a gyalogos útvonalat egyenesen az apartmanból Google Térképen.</p>
+    </div>
+    <div class="landmark-grid">
+      <a class="landmark-card reveal reveal-delay-1" href="https://www.google.com/maps/dir/?api=1&origin=46.2542929,20.145966&destination=46.253433,20.148679&travelmode=walking" target="_blank" rel="noopener">
+        <div class="landmark-photo"><img src="images/szegedi-dom.jpg" alt="Szegedi Dóm és Fogadalmi templom"></div>
+        <div class="landmark-body">
+          <h3>Dóm tér és Fogadalmi templom</h3>
+          <p>Szeged jelképe, a Nemzeti Emlékcsarnokkal és a nyári Szegedi Szabadtéri Játékok színhelyével.</p>
+          <span class="landmark-link">Gyalogos útvonal <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="landmark-card reveal reveal-delay-2" href="https://www.google.com/maps/dir/?api=1&origin=46.2542929,20.145966&destination=46.252900,20.146500&travelmode=walking" target="_blank" rel="noopener">
+        <div class="landmark-photo"><img src="images/szechenyi-ter-szeged.jpg" alt="Széchenyi tér és a szegedi városháza"></div>
+        <div class="landmark-body">
+          <h3>Széchenyi tér</h3>
+          <p>A belváros zöld szíve, patinás épületekkel, kávézókkal és padokkal árnyas fák alatt.</p>
+          <span class="landmark-link">Gyalogos útvonal <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="landmark-card reveal reveal-delay-3" href="https://www.google.com/maps/dir/?api=1&origin=46.2542929,20.145966&destination=46.248900,20.149400&travelmode=walking" target="_blank" rel="noopener">
+        <div class="landmark-photo"><img src="images/rakpart.jpg" alt="Szegedi rakpart és Tisza-part"></div>
+        <div class="landmark-body">
+          <h3>Tisza-part és rakpart</h3>
+          <p>Esti séták, kilátás a folyóra és a Belvárosi hídra, nyáron pezsgő közösségi élettel.</p>
+          <span class="landmark-link">Gyalogos útvonal <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="landmark-card reveal reveal-delay-4" href="https://www.google.com/maps/dir/?api=1&origin=46.2542929,20.145966&destination=46.253400,20.151800&travelmode=walking" target="_blank" rel="noopener">
+        <div class="landmark-photo"><img src="images/uj_zsinagoga.jpg" alt="Új zsinagóga Szegeden"></div>
+        <div class="landmark-body">
+          <h3>Új zsinagóga</h3>
+          <p>Az egyik legszebb szecessziós épület Magyarországon, lenyűgöző üvegkupolával.</p>
+          <span class="landmark-link">Gyalogos útvonal <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="audience">
+  <div class="wrap">
+    <h2 class="reveal">Kinek ajánljuk?</h2>
+    <div class="audience-grid">
+      <div class="audience-card reveal reveal-delay-1"><i class="ti ti-heart"></i><p>Pároknak romantikus városnézéshez</p></div>
+      <div class="audience-card reveal reveal-delay-2"><i class="ti ti-user"></i><p>Egyéni utazóknak</p></div>
+      <div class="audience-card reveal reveal-delay-3"><i class="ti ti-briefcase"></i><p>Üzleti vendégeknek</p></div>
+      <div class="audience-card reveal reveal-delay-4"><i class="ti ti-ticket"></i><p>Kulturális programokra érkezőknek</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="velemenyek">
+  <div class="wrap">
+    <h2 class="reveal">Vendégeink mondták</h2>
+    <div class="review-track">
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-stars">★★★★★</div>
+        <p class="quote">Tökéletes elhelyezkedés, minden sétatávolságra volt. A konyha nagy plusz volt.</p>
+        <div class="review-author">Anna, Budapest</div>
+      </div>
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-stars">★★★★★</div>
+        <p class="quote">Csendes, tiszta, modern. Pontosan azt kaptuk, amit a képeken láttunk.</p>
+        <div class="review-author">Marcus, Berlin</div>
+      </div>
+      <div class="review-card reveal reveal-delay-3">
+        <div class="review-stars">★★★★★</div>
+        <p class="quote">Üzleti út miatt szálltunk meg, de simán visszamennénk nyaralni is.</p>
+        <div class="review-author">Elena, Bécs</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="foglalas">
+  <div class="wrap">
+    <h2 class="reveal">Foglalj közvetlenül – a legjobb ár garanciájával</h2>
+    <p class="lead reveal reveal-delay-1">Nincs közvetítői jutalék, nincs rejtett költség – csak te és a belváros.</p>
+    <div class="price-chip reveal reveal-delay-1">Éjszakánként, foglaláskor visszaigazolt áron</div>
+    <div class="reveal reveal-delay-2">
+<a href="foglalasi_urlap.html">
+      <button class="btn btn-white" onclick="scrollToBooking()">Foglalás most</button></a>
+    </div>
+    <div class="contact-row reveal reveal-delay-3">
+      <a href="tel:+36301234567"><i class="ti ti-phone"></i>+36 30 123 4567</a>
+      <a href="mailto:info@citycenterstudio.hu"><i class="ti ti-mail"></i>info@citycenterstudio.hu</a>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="gyik">
+  <div class="wrap">
+    <h2 class="reveal">Gyakran ismételt kérdések</h2>
+    <div class="faq-list reveal reveal-delay-1">
+      <div class="faq-item open">
+        <button class="faq-q">Van parkolási lehetőség a közelben? <i class="ti ti-plus"></i></button>
+        <div class="faq-a"><p>Igen, ingyenes utcai parkolás érhető el az apartman közvetlen közelében, és fizetős parkolóház is található 2 percre.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Hogyan zajlik a bejelentkezés és kijelentkezés? <i class="ti ti-plus"></i></button>
+        <div class="faq-a"><p>Önálló, kódos bejelentkezés 15:00-tól bármikor, digitális útmutatóval. Kijelentkezés 11:00-ig, kulcsleadás nélkül.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Mi a házirend? <i class="ti ti-plus"></i></button>
+        <div class="faq-a"><p>Dohányzás tilos beltérben, csendes pihenő 22:00 után, háziállatok előzetes egyeztetéssel fogadhatók.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Milyen felszereltséggel várja a vendégeket? <i class="ti ti-plus"></i></button>
+        <div class="faq-a"><p>WiFi, klíma, Smart TV, teljesen felszerelt konyha, modern fürdőszoba és kényelmes franciaágy egyaránt része a stúdiónak.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Milyenek a foglalási és lemondási feltételek? <i class="ti ti-plus"></i></button>
+        <div class="faq-a"><p>Ingyenes lemondás érkezés előtt 48 órával, ezt követően az első éjszaka díja kerül felszámításra.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-col">
+        <div class="footer-logo">City Center <span>Stúdió</span></div>
+        <p>Modern stúdió apartman Szeged belvárosában, pároknak, egyéni és üzleti utazóknak egyaránt.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="ti ti-brand-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a href="#" aria-label="Booking.com"><i class="ti ti-world"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Kapcsolat</h4>
+        <div class="footer-info">
+          <p><i class="ti ti-map-pin"></i> Tisza Lajos krt. 51, 6723 Szeged</p>
+          <p><i class="ti ti-mail"></i> info@citycenterstudio.hu</p>
+          <p><i class="ti ti-phone"></i> +36 30 123 4567</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Foglalás</h4>
+        <p style="margin-bottom:20px;">Foglalj közvetlenül, közvetítő nélkül, garantáltan a legjobb áron.</p>
+        <button class="btn btn-teal" onclick="scrollToBooking()">Foglalás most</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 City Center Stúdió Apartman. Minden jog fenntartva.</span>
+      <span>Szeged, Magyarország</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
